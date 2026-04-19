@@ -1,4 +1,4 @@
-Hi, I'm Nguyen Vinh  👋  
+Hi, I'm Nguyen Vinh Phu 👋  
 🎓 Information Technology student  
 
 💻 Skills:
